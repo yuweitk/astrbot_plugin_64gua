@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.DS_Store
+data/
+
+# 卦象图片资源体积大，不入库；插件从本地资源目录读取
+64gua/
